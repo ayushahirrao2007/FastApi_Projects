@@ -1,4 +1,3 @@
-Here is your cleaned-up, properly formatted `README.md` ready to paste directly into GitHub:
 
 ```markdown
 # FastAPI Notes & Projects
