@@ -1,5 +1,4 @@
 #import the FastApi from the framework
-
 from fastapi import FastAPI
 
 #Build the Object named 'app'.
