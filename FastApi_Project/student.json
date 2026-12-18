@@ -1,0 +1,21 @@
+{
+    "S001": {
+        "id": "S001",
+        "name": "Ayush Ahirrao",
+        "age": 18,
+        "gender": "Male",
+        "branch": "CO",
+        "semester": 6,
+        "marks": {
+            "math": 76.0,
+            "ml": 92.0,
+            "python": 88.0
+        },
+        "attendance_percent": 85.0,
+        "total_marks": 256.0,
+        "percentage": 85.33,
+        "grade": "A+",
+        "result": "Pass",
+        "is_eligible_for_exam": true
+    }
+}
